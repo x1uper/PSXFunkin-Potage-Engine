@@ -62,6 +62,13 @@
 				<file name = "1.4n.cht" type = "data" source = "iso/data/songs/tutorial/tutorial.cht"/>
 				<file name = "1.4h.cht" type = "data" source = "iso/data/songs/tutorial/tutorial-hard.cht"/>
 			</dir>
+			<!-- CR7 (SIU) -->
+			<dir name = "week8">
+				<file name = "back.arc" type = "data" source = "iso/images/stages/cr7/back.arc"/>
+				<file name = "8.1e.cht" type = "data" source = "iso/data/songs/cr7/cr7-easy.cht"/>
+				<file name = "8.1n.cht" type = "data" source = "iso/data/songs/cr7/cr7.cht"/>
+				<file name = "8.1h.cht" type = "data" source = "iso/data/songs/cr7/cr7-hard.cht"/>
+			</dir>
 			<!-- Character assets -->
 			<dir name = "char">
 				<!-- Boyfriend assets -->
@@ -77,6 +84,10 @@
 				<file name = "gf.chr" type = "data" source = "iso/data/characters/gf.chr"/>
 				<file name = "gf.arc" type = "data" source = "iso/images/characters/gf/main.arc"/>
 				<file name = "speaker.tim" type = "data" source = "iso/images/characters/speaker.tim"/>
+
+				<!-- Cristiano -->
+				<file name = "cr7.chr" type = "data" source = "iso/data/characters/cristiano.chr"/>
+				<file name = "cr7.arc" type = "data" source = "iso/images/characters/cristiano/main.arc"/>
 			</dir>
 
 			<!-- Sounds effects -->
@@ -108,6 +119,7 @@
 				<file name = "week1_2.mus" type = "xa" source = "iso/songs/fresh/fresh.mus"/>
 				<file name = "week1_3.mus" type = "xa" source = "iso/songs/dadbattle/dadbattle.mus"/>
 				<file name = "week1_4.mus" type = "xa" source = "iso/songs/tutorial/tutorial.mus"/>
+				<file name = "cr7.mus" type = "xa" source = "iso/songs/cr7/cr7.mus"/>
 			</dir>
 			
 			<!-- Dummy sectors -->

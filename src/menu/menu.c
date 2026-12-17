@@ -853,6 +853,7 @@ void Menu_Tick(void)
 				{StageId_Bopeebo, 0xFF9271FD, "BOPEEBO", 1},
 				{StageId_Fresh, 0xFF9271FD, "FRESH", 1},
 				{StageId_DadBattle, 0xFF9271FD, "DADBATTLE", 1},
+				{StageId_Cr7, 0xFF1A7A32, "CR7", 1},
 			};
 			
 			//Initialize page

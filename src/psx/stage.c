@@ -38,6 +38,7 @@ static const u8 note_anims[4][3] = {
 //Stage definitions
 #include "stages/dummy.h"
 #include "stages/week1.h"
+#include "stages/cr7.h"
 
 static const StageDef stage_defs[StageId_Max] = {
 	#include "stagedef_disc1.h"
